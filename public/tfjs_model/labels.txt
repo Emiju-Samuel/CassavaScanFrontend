@@ -1,0 +1,6 @@
+bacterial_blight
+brown_spot
+brown_streak
+green_mite
+healthy
+mosaic

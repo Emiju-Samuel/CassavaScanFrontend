@@ -1,0 +1,19 @@
+{
+  "name": "CassavaScan",
+  "short_name": "CassavaScan",
+  "description": "Offline-first cassava disease detection (AI + farmer observations).",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#059669",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
+
